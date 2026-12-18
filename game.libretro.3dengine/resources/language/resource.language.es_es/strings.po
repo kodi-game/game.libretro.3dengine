@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.3dengine\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-09-01 12:30i\n"
-"PO-Revision-Date: 2026-12-15 10:18+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-3dengine/es_es/>\n"
 "Language: es_es\n"
@@ -27,7 +27,7 @@ msgstr "Demostración técnica de libretro GL con funciones adicionales (cámara
 
 msgctxt "#30001"
 msgid "Internal resolution"
-msgstr "Resolución Interna"
+msgstr "Resolución interna"
 
 msgctxt "#30002"
 msgid "Cube size"
